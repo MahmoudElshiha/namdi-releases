@@ -2,7 +2,7 @@
 
 # لله نمضي: تطبيق أندرويد
 
-**[نزّل آخر نسخة](https://github.com/MahmoudElshiha/shared-ledger-releases/releases/latest/download/shared-ledger.apk)**
+**[نزّل آخر نسخة](https://github.com/MahmoudElshiha/namdi-releases/releases/latest/download/namdi.apk)**
 
 1. نزّل الملف وافتحه.
 2. لو أندرويد طلب إذن التثبيت من مصدر غير معروف، وافق للمتصفح اللي نزّلت منه.
